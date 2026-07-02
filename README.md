@@ -88,15 +88,14 @@ npm run dev
 
 ---
 
-## 📊 Offline Evaluation & Benchmarking
+## 📊 Stage 3: Official Code Reproduction (CLI)
 
-If you just want to run the core engine from the command line for scoring and benchmarking (without the UI):
+To strictly reproduce the final `submission.csv` on the 100K candidates (for Hackathon Stage 3 validation), run the following single command from the project root:
 
-**Generate Submission (CLI):**
 ```bash
-python -m engine.rank
+python -m engine.rank --candidates data/candidates.jsonl --out team_avengers_of_innovation.csv
 ```
-*Outputs the top 100 to `submission.csv` and validates it.*
+*(This command automatically loads pre-computed models, ranks candidates using strict CPU limits, generates XAI reasoning, and validates the exact 100-row CSV format).*
 
 **Run Benchmark:**
 ```bash

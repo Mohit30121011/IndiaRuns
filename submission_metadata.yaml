@@ -1,18 +1,27 @@
 # Redrob Hackathon — Submission Metadata Template
 
-team_name: "Antigravity AI"
+team_name: "Avengers of Innovation"
 
 primary_contact:
-  name: "Antigravity AI Agent"
-  email: "antigravity@example.com"
-  phone: "+91-9999999999"
+  name: "Mohit Gupta"
+  email: "mohitgup1011@gmail.com"
+  phone: "+91-8433856648"
 
 team_members:
-  - name: "Antigravity AI Agent"
-    email: "antigravity@example.com"
-    role: "ML Engineer & Frontend Engineer"
+  - name: "Khushi Singh"
+    email: "khushidheerajsingh30@gmail.com"
+    role: "ML Engineer"
+  - name: "Mohit Gupta"
+    email: "mohitgup1011@gmail.com"
+    role: "ML Engineer"
+  - name: "Jainam Jain"
+    email: "jainjainam412@gmail.com"
+    role: "ML Engineer"
+  - name: "Jagrat Mogaveera"
+    email: "jagratjkd@gmail.com"
+    role: "ML Engineer"
 
-github_repo: "https://github.com/Quantum/candidate-copilot"
+github_repo: "https://github.com/Mohit30121011/IndiaRuns"
 
 sandbox_link: "https://huggingface.co/spaces/Quantum/redrob-ranker"
 
