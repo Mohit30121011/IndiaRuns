@@ -23,7 +23,7 @@ team_members:
 
 github_repo: "https://github.com/Mohit30121011/IndiaRuns"
 
-sandbox_link: "https://huggingface.co/spaces/Quantum/redrob-ranker"
+sandbox_link: "https://colab.research.google.com/github/Mohit30121011/IndiaRuns/blob/main/colab_sandbox.ipynb"
 
 reproduce_command: "python engine/rank.py --candidates data/candidates.jsonl --out submission.csv"
 
